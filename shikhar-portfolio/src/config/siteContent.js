@@ -11,17 +11,17 @@
 export const siteContent = {
   personal: {
     name: 'Shikhar Singh',
-    title: 'AI Developer | Builder | Future Founder',
+    title: 'Aspiring Data Science & AI Engineer',
     subtitle:
-      'I design AI products that feel cinematic, ship fast, and scale like startup infrastructure from day one.',
-    heroTagline: 'AI x Startup x Future Systems',
+      'Focused on building LLM-powered applications, AI agents, and practical GenAI products with real-world impact.',
+    heroTagline: 'Lucknow, India | SHIKHAR SINGH',
     typingWords: [
-      'Building autonomous AI workflows.',
-      'Shipping products with startup velocity.',
-      'Designing future-ready human interfaces.',
+      'Building LLM-based applications and AI agents.',
+      'Exploring RAG pipelines with LangChain and FAISS.',
+      'Preparing for real-world GenAI product engineering.',
     ],
     ctaPrimary: { label: 'Explore Projects', href: '#projects' },
-    ctaSecondary: { label: 'Let\'s Build Together', href: '#contact' },
+    ctaSecondary: { label: 'Connect on LinkedIn', href: '#contact' },
   },
 
   navigation: {
@@ -36,22 +36,22 @@ export const siteContent = {
 
   about: {
     heading: 'About',
-    bio: 'I am a product-minded AI developer blending deep engineering, interaction design, and founder energy. My work sits at the intersection of intelligent systems, storytelling interfaces, and practical automation.',
+    bio: 'Aspiring Data Science and AI Engineer with strong foundations in Python, Java, and Data Structures and Algorithms. Currently focused on LLM applications, AI agents, API integrations, and RAG-based systems using LangChain and vector databases.',
     cards: [
       {
-        title: 'AI Product Thinking',
+        title: 'GenAI Focus',
         description:
-          'From idea to MVP, I architect AI features around user value, not hype cycles.',
+          'Hands-on with LLM workflows, prompt engineering, RAG, and LangChain-driven application design.',
       },
       {
-        title: 'Builder Mentality',
+        title: 'Education',
         description:
-          'I move quickly across prototyping, full-stack integration, and deployment workflows.',
+          'B.Tech in Computer Science and Engineering at Bansal Institute of Engineering and Technology (AKTU), Lucknow. Expected 2027, CGPA 8.2.',
       },
       {
-        title: 'Founder Lens',
+        title: 'Career Objective',
         description:
-          'I prioritize leverage, defensibility, and execution systems for long-term startup outcomes.',
+          'Seeking opportunities to contribute to cutting-edge GenAI systems and gain real-world AI product development experience.',
       },
     ],
   },
@@ -60,32 +60,47 @@ export const siteContent = {
     heading: 'Skills',
     categories: [
       {
-        name: 'AI and ML',
+        name: 'AI and Data',
         items: [
           { label: 'Python', iconKey: 'python' },
-          { label: 'PyTorch', iconKey: 'pytorch' },
-          { label: 'TensorFlow', iconKey: 'tensorflow' },
-          { label: 'OpenAI Stack', iconKey: 'openai' },
+          { label: 'Prompt Engineering', iconKey: 'openai' },
+          { label: 'LangChain', iconKey: 'openai' },
+          { label: 'RAG', iconKey: 'openai' },
+          { label: 'FAISS (Learning)', iconKey: 'openai' },
         ],
       },
       {
-        name: 'Frontend and Experience',
+        name: 'Programming',
+        items: [
+          { label: 'Java', iconKey: 'java' },
+          { label: 'JavaScript', iconKey: 'javascript' },
+          { label: 'Node.js', iconKey: 'node' },
+          { label: 'Express.js', iconKey: 'express' },
+          { label: 'FastAPI (Learning)', iconKey: 'fastapi' },
+        ],
+      },
+      {
+        name: 'Tools and Fundamentals',
+        items: [
+          { label: 'MongoDB', iconKey: 'mongo' },
+          { label: 'SQL (Basics)', iconKey: 'sql' },
+          { label: 'Git', iconKey: 'git' },
+          { label: 'VS Code', iconKey: 'vscode' },
+          { label: 'DSA (Java)', iconKey: 'java' },
+          { label: 'OOP and API Design', iconKey: 'apidesign' },
+        ],
+      },
+      {
+        name: 'Current Portfolio Stack',
         items: [
           { label: 'React', iconKey: 'react' },
           { label: 'TypeScript', iconKey: 'typescript' },
           { label: 'Three.js', iconKey: 'three' },
           { label: 'Framer Motion', iconKey: 'framer' },
           { label: 'Tailwind CSS', iconKey: 'tailwind' },
-        ],
-      },
-      {
-        name: 'Backend and Infra',
-        items: [
-          { label: 'Node.js', iconKey: 'node' },
-          { label: 'FastAPI', iconKey: 'fastapi' },
+          { label: 'Docker', iconKey: 'docker' },
           { label: 'PostgreSQL', iconKey: 'postgres' },
           { label: 'MongoDB', iconKey: 'mongo' },
-          { label: 'Docker', iconKey: 'docker' },
         ],
       },
     ],
@@ -94,51 +109,62 @@ export const siteContent = {
   projects: {
     heading: 'Projects',
     intro:
-      'A focused portfolio of AI-first products, crafted to solve real problems with bold user experiences.',
+      'Selected projects showcasing LLM apps, AI product experiments, and full-stack implementation skills.',
     items: [
       {
-        name: 'ImpressIQ',
-        short: 'AI intelligence layer for personalized outreach and conversion workflows.',
+        name: 'PDF Chatbot (LangChain + FAISS + FastAPI)',
+        short: 'AI chatbot for PDF interaction using retrieval-augmented generation workflows.',
         details:
-          'Built a signal-driven platform that scores lead intent, drafts context-aware communication, and creates a measurable conversion loop for modern growth teams.',
-        image: '/project-previews/impressiq.svg',
+          'Building an AI-powered chatbot that lets users upload PDFs and ask context-aware questions through LangChain workflows, FAISS semantic retrieval, and FastAPI backend APIs.',
+        image: '/project-previews/pdf-chatbot.svg',
         githubUrl: 'https://github.com/',
         liveUrl: 'https://example.com/',
-        stack: ['React', 'Node.js', 'LLM APIs', 'PostgreSQL'],
-        status: 'Live Prototype',
+        stack: ['LangChain', 'FAISS', 'FastAPI', 'RAG'],
+        status: 'In Development',
       },
       {
-        name: 'MicroGPT',
-        short: 'Lightweight multi-agent framework for task automation and reasoning.',
+        name: 'AI Resume Builder',
+        short: 'AI-powered resume generator using GPT APIs and prompt pipelines.',
         details:
-          'Designed modular agents that coordinate goals, memory, and tool-calling to automate repetitive operations with auditability and low latency.',
-        image: '/project-previews/microgpt.svg',
+          'Developed a resume generation tool with structured prompt workflows, API integration, and responsive UI to produce professional resume drafts quickly.',
+        image: '/project-previews/ai-resume-builder.svg',
         githubUrl: 'https://github.com/',
         liveUrl: 'https://example.com/',
-        stack: ['Python', 'FastAPI', 'Vector DB', 'Docker'],
-        status: 'In Active Development',
+        stack: ['GPT APIs', 'Prompt Engineering', 'Frontend', 'API Integration'],
+        status: 'Completed',
       },
       {
-        name: 'Ghiblify',
-        short: 'Creative AI app that transforms visuals into stylized cinematic worlds.',
+        name: 'VibeCheck AI',
+        short: 'AI utility for face rating, tone enhancement, and chat generation.',
         details:
-          'Engineered a media pipeline for style transfer and prompt-controlled generation, optimized for social-ready assets and rapid iteration.',
+          'Built a personalized AI experience by combining face analytics concepts, tone enhancement, and real-time LLM-based response generation.',
+        image: '/project-previews/vibecheck-ai.svg',
+        githubUrl: 'https://github.com/',
+        liveUrl: 'https://example.com/',
+        stack: ['LLM APIs', 'JavaScript', 'Realtime Interaction'],
+        status: 'Prototype',
+      },
+      {
+        name: 'Ghiblify - AI Image Generator',
+        short: 'Web app to transform images into Ghibli-style artworks.',
+        details:
+          'Created an end-to-end image transformation pipeline from upload to stylized output using pretrained AI models and web-based UX.',
         image: '/project-previews/ghiblify.svg',
         githubUrl: 'https://github.com/',
         liveUrl: 'https://example.com/',
-        stack: ['React', 'Diffusion Models', 'Cloud Storage', 'Serverless'],
-        status: 'Beta Launch',
+        stack: ['AI Models', 'Image Processing', 'Web App'],
+        status: 'Completed',
       },
       {
-        name: 'Medical Store Automation',
-        short: 'Operational intelligence platform for inventory, billing, and compliance.',
+        name: 'AI Interview Preparation System',
+        short: 'AI-based mock interview platform with dynamic question generation.',
         details:
-          'Delivered a robust automation suite for retail pharmacy operations, combining live stock monitoring, billing workflows, and predictive alerts.',
-        image: '/project-previews/medical-store.svg',
+          'Developed a mock interview system that generates interview questions dynamically and applies evaluation logic for practice and feedback workflows.',
+        image: '/project-previews/ai-interview-system.svg',
         githubUrl: 'https://github.com/',
         liveUrl: 'https://example.com/',
-        stack: ['React', 'Node.js', 'MongoDB', 'Analytics'],
-        status: 'Production Ready',
+        stack: ['AI Question Generation', 'System Design', 'Evaluation Logic'],
+        status: 'In Progress',
       },
     ],
   },
@@ -146,12 +172,13 @@ export const siteContent = {
   contact: {
     heading: 'Contact',
     copy:
-      'Building something meaningful in AI, automation, or next-gen product design? Let us shape it together.',
-    email: 'shikhar.dev@proton.me',
+      'Open to internship and collaboration opportunities in Data Science, GenAI, and AI product development.',
+    email: 'shikhar71615@gmail.com',
     social: [
-      { label: 'GitHub', iconKey: 'github', href: 'https://github.com/' },
-      { label: 'LinkedIn', iconKey: 'linkedin', href: 'https://linkedin.com/' },
-      { label: 'Email', iconKey: 'email', href: 'mailto:shikhar.dev@proton.me' },
+      { label: 'GitHub', iconKey: 'github', href: 'https://github.com/shikhar3dev' },
+      { label: 'LinkedIn', iconKey: 'linkedin', href: 'https://www.linkedin.com/in/shikhar-singh-157166358/' },
+      { label: 'Email', iconKey: 'email', href: 'mailto:shikhar71615@gmail.com' },
+      { label: 'Phone', iconKey: 'phone', href: 'tel:+916392305235' },
     ],
   },
 
@@ -176,42 +203,47 @@ export const siteContent = {
     starterMessage:
       'Shikhar AI Assistant online. Ask me about projects, stack, or collaboration.',
     suggestions: [
-      'Tell me about ImpressIQ',
-      'What can Shikhar build in AI?',
+      'Tell me about the PDF Chatbot project',
+      'What are Shikhar\'s AI skills?',
       'How to contact Shikhar?',
     ],
     fallbackResponse:
       'I can help with project details, collaboration scope, tech stack, and next-step recommendations. Try asking about any project by name.',
     responseRules: [
       {
-        keywords: ['impressiq'],
+        keywords: ['pdf', 'chatbot', 'langchain', 'faiss'],
         response:
-          'ImpressIQ is an AI outreach intelligence system for intent scoring, personalized messaging, and conversion optimization.',
+          'The PDF Chatbot project uses LangChain, FAISS, and FastAPI to let users upload PDFs and get context-aware answers with a RAG pipeline.',
       },
       {
-        keywords: ['microgpt'],
+        keywords: ['resume', 'builder'],
         response:
-          'MicroGPT is a modular multi-agent framework focused on automation, memory, and reliable tool orchestration.',
+          'AI Resume Builder generates professional resumes using GPT APIs and structured prompt workflows.',
       },
       {
-        keywords: ['ghiblify'],
+        keywords: ['vibecheck', 'vibe'],
         response:
-          'Ghiblify is a creative AI studio for cinematic visual style transfer and prompt-guided content generation.',
+          'VibeCheck AI focuses on face rating concepts, tone enhancement, and chat generation with real-time intelligent responses.',
       },
       {
-        keywords: ['medical', 'store'],
+        keywords: ['ghiblify', 'image'],
         response:
-          'Medical Store Automation streamlines billing, inventory, and compliance workflows with predictive alerting.',
+          'Ghiblify transforms images into Ghibli-style artwork using pretrained models and a complete upload-to-output pipeline.',
+      },
+      {
+        keywords: ['interview'],
+        response:
+          'The AI Interview Preparation System generates dynamic interview questions and includes evaluation logic for mock interview practice.',
       },
       {
         keywords: ['contact', 'email'],
         response:
-          'You can reach Shikhar at shikhar.dev@proton.me or use the contact form in the final section.',
+          'You can reach Shikhar at shikhar71615@gmail.com or call +91 6392305235. You can also use the contact form.',
       },
       {
         keywords: ['stack', 'tech'],
         response:
-          'Core stack includes React, TypeScript, Three.js, Framer Motion, Python, FastAPI, LLM tooling, and cloud deployment workflows.',
+          'Core skills include Python, Java, JavaScript, LangChain, RAG, FAISS, FastAPI, Node.js, Express.js, MongoDB, SQL basics, and DSA in Java.',
       },
     ],
   },

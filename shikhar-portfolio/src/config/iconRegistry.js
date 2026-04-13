@@ -1,21 +1,38 @@
-import { FaEnvelope, FaGithub, FaLinkedin, FaNodeJs, FaPython, FaReact } from 'react-icons/fa'
 import {
+  FaDatabase,
+  FaEnvelope,
+  FaGithub,
+  FaGitAlt,
+  FaJava,
+  FaLinkedin,
+  FaNodeJs,
+  FaPhoneAlt,
+  FaPython,
+  FaReact,
+} from 'react-icons/fa'
+import {
+  SiExpress,
   SiDocker,
   SiFastapi,
   SiFramer,
+  SiJavascript,
   SiMongodb,
   SiOpenai,
   SiPostgresql,
   SiPytorch,
+  SiSqlite,
   SiTailwindcss,
   SiTensorflow,
   SiThreedotjs,
   SiTypescript,
 } from 'react-icons/si'
+import { VscVscode } from 'react-icons/vsc'
 
 // Icon keys used in siteContent.js map to actual icon components here.
 export const iconRegistry = {
   python: FaPython,
+  java: FaJava,
+  javascript: SiJavascript,
   pytorch: SiPytorch,
   tensorflow: SiTensorflow,
   openai: SiOpenai,
@@ -28,8 +45,14 @@ export const iconRegistry = {
   fastapi: SiFastapi,
   postgres: SiPostgresql,
   mongo: SiMongodb,
+  sql: SiSqlite,
   docker: SiDocker,
+  express: SiExpress,
+  git: FaGitAlt,
+  vscode: VscVscode,
+  apidesign: FaDatabase,
   github: FaGithub,
   linkedin: FaLinkedin,
   email: FaEnvelope,
+  phone: FaPhoneAlt,
 }
