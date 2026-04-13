@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="ImpressIQ preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061a2c"/>
+      <stop offset="60%" stop-color="#19284f"/>
+      <stop offset="100%" stop-color="#3b1d63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.5">
+    <circle cx="250" cy="180" r="120"/>
+    <circle cx="920" cy="500" r="180"/>
+  </g>
+  <rect x="130" y="130" width="940" height="420" rx="28" fill="#0f172a" fill-opacity="0.72" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="170" y="230" fill="#a5f3fc" font-size="70" font-family="Orbitron, sans-serif">ImpressIQ</text>
+  <text x="170" y="300" fill="#cbd5e1" font-size="34" font-family="Space Grotesk, sans-serif">Personalized outreach intelligence engine</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="MicroGPT preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="60%" stop-color="#202b3c"/>
+      <stop offset="100%" stop-color="#1f426a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 530 C220 410 380 620 620 500 C840 380 980 530 1200 450" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="4" fill="none"/>
+  <rect x="130" y="130" width="940" height="420" rx="28" fill="#0f172a" fill-opacity="0.75" stroke="#93c5fd" stroke-opacity="0.5"/>
+  <text x="170" y="230" fill="#bfdbfe" font-size="70" font-family="Orbitron, sans-serif">MicroGPT</text>
+  <text x="170" y="300" fill="#cbd5e1" font-size="34" font-family="Space Grotesk, sans-serif">Multi-agent task automation framework</text>
+</svg>
